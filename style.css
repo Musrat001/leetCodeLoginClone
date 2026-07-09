@@ -1,0 +1,328 @@
+* {
+    padding: 0px;
+    margin: 0px;
+    border: border-box;
+}
+
+body {
+    background-color: #0909090a;
+    display: flex;
+    align-items: center;
+    justify-content: space-evenly;
+    flex-direction: column;
+    gap: 0.7rem;
+}
+
+header nav {
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+    background-color: rgb(255, 255, 255);
+    width: 100vw;
+    height: 2.8rem;
+}
+
+nav #left ul {
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+    list-style-type: none;
+    /* border: 1px solid black; */
+    /* gap: 1rem;
+    padding: 1rem; */
+}
+
+#left ul li {
+    font-size: 1.1rem;
+    font-weight: 100;
+    color: rgb(123, 122, 121);
+    padding: .5em;
+    padding: 1rem .5rem;
+}
+#leetCodeLogo img{
+    width: 2rem;
+    height: 2rem;
+}
+
+ul li #interview {
+    border: none;
+    width: 5.1rem;
+    font-size: 1rem;
+    font-weight: 100;
+
+}
+
+ul li #interview option {
+    border: none;
+    outline: none;
+}
+
+ul li #store {
+    border: none;
+    width: 3.5rem;
+    font-size: 1rem;
+    font-weight: 100;
+    color: #FFA116;
+}
+
+
+nav #right {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 1rem;
+    padding: 1rem .5rem;
+}
+
+
+#right #search {
+    border: none;
+    background-color: #0000000A;
+    color: black;
+    width: 3rem
+}
+
+
+#right #searchBox {
+    display: flex;
+    background-color: #0000000A;
+    color: black;
+    padding: .4rem 1rem;
+    width: 6rem;
+    align-items: center;
+    gap: 1rem;
+    border-radius: 1rem;
+}
+
+#right p {
+
+    padding: .4rem;
+    width: 6rem;
+    text-align: center;
+    border-radius: .5rem;
+    background-color: #FFA1161F;
+    color: #FFA116;
+}
+
+
+.login-container {
+    width: 21rem;
+    background: #fff;
+    padding: 1rem 2rem;
+    border-radius: 4px;
+    /* box-shadow: 0 5px 25px rgba(0, 0, 0, .08); */
+    /* border: 1px solid black; */
+
+}
+
+.logo {
+    width: 3.3rem;
+    display: block;
+    margin: auto;
+}
+
+h1 {
+    text-align: center;
+    font-size: 1.5rem;
+    font-weight: 500;
+    margin: 8px 0 35px;
+}
+
+.input-box {
+    margin-bottom: 25px;
+}
+
+.input-box input {
+    width: 80%;
+    padding: .7rem 2rem;
+    border: 1px solid #d4d7dd;
+    border-radius: 4px;
+    background: #edf3ff;
+    font-size: 1rem;
+    outline: none;
+    transition: .3s;
+}
+
+.input-box input:focus {
+    border-color: #3c82f6;
+}
+
+.password {
+    position: relative;
+}
+
+.password i {
+    position: absolute;
+    right: 18px;
+    top: 50%;
+    transform: translateY(-50%);
+    color: #666;
+    cursor: pointer;
+}
+
+.captcha {
+    border: 1px solid #ddd;
+    border-radius: 3px;
+    padding: .7rem 2rem;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 18px;
+}
+
+.left {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.left i {
+    color: #2ca24f;
+    font-size: 2rem;
+}
+
+.left span {
+    font-size: 1rem;
+}
+
+.right {
+    text-align: right;
+}
+
+.right h4 {
+    font-size: .6rem;
+    letter-spacing: 2px;
+}
+
+.right small {
+    color: #666;
+}
+
+button {
+    width: 100%;
+    padding: .7rem 2rem;
+    background: #60717d;
+    color: #fff;
+    border: none;
+    border-radius: 3px;
+    font-size: 1rem;
+    cursor: pointer;
+    transition: .3s;
+}
+
+button:hover {
+    background: #4f606d;
+}
+
+.terms {
+    display: flex;
+    text-align: center;
+    margin: 1rem 0px;
+    color: #777;
+    font-size: 15px;
+    width: 100%;
+}
+
+.terms a {
+    color: #2b73ff;
+    text-decoration: none;
+    /* margin: 0px 10px; */
+}
+
+.links {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 1rem;
+
+}
+
+.links a {
+    text-decoration: none;
+    color: #777;
+    font-size: 16px;
+}
+
+.or {
+    text-align: center;
+    color: #9a9a9a;
+    margin-bottom: .5rem;
+}
+
+.social {
+    display: flex;
+    justify-content: center;
+    gap: 28px;
+}
+
+.social a {
+    width: 46px;
+    height: 46px;
+    border-radius: 50%;
+    background: #ececec;
+    color: #666;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-decoration: none;
+    font-size: 22px;
+    transition: .3s;
+}
+
+.social a:hover {
+    background: #ddd;
+}
+
+.footer {
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+    background-color: rgb(255, 255, 255);
+    width: 100vw;
+    height: 2.8rem;
+    position: absolute;
+    bottom: 0px;
+}
+
+.footer-left {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+    flex-wrap: wrap;
+    font-size: .9rem;
+}
+
+.footer-left a {
+    text-decoration: none;
+    color: #444;
+    transition: .3s;
+}
+
+.footer-left a:hover {
+    color: #ffa116;
+
+}
+
+.copyright {
+    color: #666;
+}
+
+.divider {
+    color: #c8c8c8;
+}
+
+.footer-right {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    color: #444;
+    cursor: pointer;
+    font-size: .8rem;
+}
+
+.flag img {
+    width: 1.5rem;
+    height: 1.5rem;
+    /* border: 1px solid black; */
+    border-radius: 50%;
+    background-size: contain;
+}
